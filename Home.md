@@ -3,7 +3,7 @@
 * 오픈소스 Ground Control System(GCS) 프로그램 사용  
 _ex. QGroundControl, MissionPlanner, ..._  
 * 각각의 드론에 ssh 원격 접속  
-_모두 다른 커널에서 동작, 드론 간의 정보 공유 불가_
+_- 모두 다른 커널에서 동작, 드론 간의 정보 공유 불가_
 
 ### 설계한 시스템  
 * 한 곳에서 모든 드론의 정보 취합 가능  
