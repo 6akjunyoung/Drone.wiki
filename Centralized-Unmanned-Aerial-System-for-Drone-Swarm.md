@@ -10,7 +10,7 @@ _모두 다른 커널에서 동작, 드론 간의 정보 공유 불가_
 * 드론의 자동화 시스템  
 _ex. 드론1이 문제 식별하면, 나머지 드론이 드론1 주변으로 작전 가능_
 
-# UAS
+# UAS (Unmmaned Aerial System)  
 ## Environment
 ### Intel Aero Ready-to-Fly(RTF) Drone  
 * 보드에 UbuntuOS 구축  
