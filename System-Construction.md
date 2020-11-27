@@ -22,7 +22,7 @@ _complete_
 > ![shell](https://ifh.cc/g/WNlWRj.png)  
 
 
-2. Upgrade BIOS_Version
+2. Upgrade BIOS_Version (aero-01.00.11 -> aero-01.00.16)
 > 1. Download aero-bios-01.00.16-r-1.corei7_64.rpm  
 https://downloadcenter.intel.com/download/27833/Intel-Aero-Platform-for-UAVs-Installation-Files?v=t  
 > 2. USB에 rpm 파일 그대로 넣기  
@@ -35,4 +35,13 @@ https://downloadcenter.intel.com/download/27833/Intel-Aero-Platform-for-UAVs-Ins
 _media/ 디젝토리에 usb생성_  
 `mkdir /media/usb`  
 _/media/usb에 fat형식으로 마운트 (USB의 위치 잘 확인하여 /dev/sda1 변경)_  
-`sudo mount -t vfat /dev/sda1 /media/usb`
+`sudo mount -t vfat /dev/sda1 /media/usb`  
+_aero-bios-01.00.11 version 삭제_  
+`cd /media/usb`  
+`rpm -ev aero-bios-01.00.11-r1.corei7_64`  
+_aero-bios-01.00.16 version으로 upgrade_  
+`rpm -i aero-bios-01.00.16-r1.corei7_64.rpm`  
+`aero-bios-update`  
+`reboot`  
+> complete  
+`aero-get-version.py`
