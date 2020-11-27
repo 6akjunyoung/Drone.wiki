@@ -1,5 +1,5 @@
 # Reference
-###초반 세팅할 때에 많은 도움이 되었던 링크
+### 초반 세팅할 때에 많은 도움이 되었던 링크
 * github  
 https://github.com/intel-aero/meta-intel-aero/wiki/01-About-Intel-Aero  
 
