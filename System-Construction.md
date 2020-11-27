@@ -20,7 +20,7 @@ _complete_
 > 
 > 이제부터 리눅스 부팅하면 보이는 쉘  
 > ![shell](https://ifh.cc/g/WNlWRj.png)  
-
+  
 
 2. Upgrade BIOS_Version (aero-01.00.11 -> aero-01.00.16)
 > 1. Download aero-bios-01.00.16-r-1.corei7_64.rpm  
@@ -45,5 +45,6 @@ _aero-bios-01.00.16 version으로 upgrade_
 `reboot`
 > complete  
 `aero-get-version.py`  
-![bios_complete](https://ifh.cc/g/w7YJPz.jpg)
-
+![bios_complete](https://ifh.cc/g/w7YJPz.jpg)  
+  
+3. 
