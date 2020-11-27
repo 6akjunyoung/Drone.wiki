@@ -1,4 +1,4 @@
-# Motivation
+# Design Centralized Unmanned Aerial System for Drone Swarm
 ### 기존 시스템  
 * 오픈소스 Ground Control System(GCS) 프로그램 사용  
 _ex. QGroundControl, MissionPlanner, ..._  
