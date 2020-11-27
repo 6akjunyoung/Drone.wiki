@@ -42,6 +42,8 @@ _aero-bios-01.00.11 version 삭제_
 _aero-bios-01.00.16 version으로 upgrade_  
 `rpm -i aero-bios-01.00.16-r1.corei7_64.rpm`  
 `aero-bios-update`  
-`reboot`  
+`reboot`
 > complete  
-`aero-get-version.py`
+`aero-get-version.py`  
+![bios_complete](https://ifh.cc/g/w7YJPz.jpg)
+
