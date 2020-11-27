@@ -22,6 +22,6 @@ _ex. 드론1이 문제 식별하면, 나머지 드론이 드론1 주변으로 �
 ## Socket Communication
 ### Socket Programming
 * GCS  
-_Server_  
+_- Server_  
 * Multiple Drones  
-_Multi-Client_
+_- Multi-Client_
