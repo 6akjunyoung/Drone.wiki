@@ -32,7 +32,7 @@ _- USB type은 FAT32_
 ![fdisk](https://ifh.cc/g/D4eq4q.jpg)  
 4. rpm 파일 마운트  
 `ls`_하면 media/ 디렉토리 확인 가능_    
-_media/ 디젝토리에 usb생성_  
+_media/ 디렉토리에 usb생성_  
 `mkdir /media/usb`  
 _/media/usb에 fat형식으로 마운트 (USB의 위치 잘 확인하여 /dev/sda1 변경)_  
 `sudo mount -t vfat /dev/sda1 /media/usb`  
