@@ -14,7 +14,14 @@ https://www.youtube.com/playlist?list=PLTQSXsG86pGfyZm5ac6-ZtQsEniUJIE9o
 ![인텔드론배터리커텍터](https://github.com/intel-aero/Documents/raw/master/doc_photos/cables_XT60_small.jpg)  
 
 ### 충전기
-전원 입력 전압에 맞는 충전기 사용  
-12V 5A 명호전자 충전기와 xt60 암 커넥터를 연결
+전원 입력 전압에 맞는 충전기 제작  
+12V 5A 충전기와 xt60 암 커넥터를 연결
 ![충전기](https://gunstory.co.kr/web/product/big/201908/b94b3e88bed110937997b30a89bd7280.jpg)  
 ![xt60암수](https://lh3.googleusercontent.com/proxy/zqwGedv_B_Ez04y4-6IZ9jVhNOTR2LeCvoIEAv8XQY0M-FyKnPERemdAMP51M5tcdN2tEAKU4h6uPhxW47Dg8sRB-PoVYUWxVCq_45H6wHGN6bGb)
+
+> 1. 충전기 절단 후 오실로스코프로 +,- 확인  
+> ![오실로스코프로충전기확인](https://ifh.cc/g/jY0thE.jpg)
+> 2. 충전기와 xt60 연결
+> ![연결](https://ifh.cc/g/aRCYBp.jpg)
+> 3. 연결 후 12V 출력되는지 확인
+> ![12V](https://ifh.cc/g/cbaHa6.jpg)
